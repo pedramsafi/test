@@ -1,0 +1,14 @@
+#!/bin/sh
+#
+# My custom airframe
+#
+
+. /etc/init.d/rc.mc_defaults
+
+set MIXER quad_x_test
+set PWM_OUT 1234
+
+if [ $AUTOCNF = yes ]
+then
+	# param set PWM_MIN 1075
+fi

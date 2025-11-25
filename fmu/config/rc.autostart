@@ -1,0 +1,4 @@
+if param compare SYS_AUTOSTART 1300001
+then
+	. /fs/microsd/ext_autostart/airframes/1300001_stratin
+fi

@@ -1,0 +1,68 @@
+#!/bin/sh
+#
+# @name stratin
+#
+# @type Standard Plane
+# @class Plane
+#
+# @maintainer P.Safi
+#
+
+. ${R}etc/init.d/rc.fw_defaults
+
+param set-default SYS_AUTOSTART 1230010
+param set-default SYS_AUTOCONFIG 1
+
+#custom airframe
+param set-default CA_AIRFRAME 9
+
+param set-default CA_ROTOR_COUNT 1
+param set-default CA_ROTOR0_PX -0.8128
+
+param set-default CA_SV_CS_COUNT 2
+
+param set-default CA_SV_CS0_TYPE 6
+param set-default CA_SV_CS0_TRQ_R 0.5
+param set-default CA_SV_CS0_TRQ_P -0.5000
+param set-default CA_SV_CS0_TRIM 0.0
+
+param set-default CA_SV_CS1_TYPE 5
+param set-default CA_SV_CS1_TRQ_R -0.4
+param set-default CA_SV_CS1_TRQ_P -0.5000
+param set-default CA_SV_CS1_TRIM 0.0
+
+param set-default CA_ROTOR0_AX 1.0
+param set-default CA_ROTOR0_AY 0.0
+param set-default CA_ROTOR0_AZ 0.0
+
+param set-default BAT1_N_CELLS 6
+# param set-default COM_PREARM_MODE 2
+param set-default EKF2_IMU_POS_X 0.3
+param set-default MAN_ARM_GESTURE 0
+param set-default PWM_AUX_DIS7 1570
+param set-default PWM_AUX_DIS8 1450
+param set-default PWM_AUX_FUNC1 101
+param set-default PWM_AUX_FUNC7 201
+param set-default PWM_AUX_FUNC8 202
+param set-default PWM_AUX_MAX1 2000
+param set-default PWM_AUX_MIN1 1100
+param set-default PWM_AUX_REV 64
+param set-default PWM_AUX_TIM2 400
+
+
+# Launch detection
+param set-default FW_LAUN_AC_T 0.05
+param set-default FW_LAUN_AC_THLD 98.0
+param set-default FW_LAUN_DETCN_ON 1
+param set-default FW_LAUN_MOT_DEL 1
+
+
+# airspeed sensor
+param set-default UAVCAN_SUB_ASPD 1
+param set-default UAVCAN_SUB_DPRES 1
+param set-default FW_USE_AIRSPD 1
+param set-default SYS_HAS_NUM_ASPD 1
+
+# GPS settings
+param set-default COM_ARM_WO_GPS 0
+param EKF2_GPS_CHECK 29

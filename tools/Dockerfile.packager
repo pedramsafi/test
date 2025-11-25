@@ -1,0 +1,11 @@
+FROM ubuntu:focal
+
+RUN apt update && \
+    apt install -y --no-install-recommends wget sudo gzip jq
+
+RUN wget --no-check-certificate https://downloads.mender.io/mender-artifact/3.5.1/linux/mender-artifact -O /usr/local/bin/mender-artifact && \
+    chmod +x /usr/local/bin/mender-artifact
+
+WORKDIR /workspace
+COPY . /workspace
+CMD ["sleep","infinity"]
